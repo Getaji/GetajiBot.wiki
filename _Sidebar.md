@@ -1,5 +1,5 @@
 # コマンド
-- [コマンドについて](コマンド)
-- [help](help)
-- [commands](commands)
-- [ping](ping)
+[コマンドについて](コマンド)  
+[help](help)  
+[commands](commands)  
+[ping](ping)  
